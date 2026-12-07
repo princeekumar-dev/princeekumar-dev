@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**princeekumar-dev/princeekumar-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Prince Kumar 👋
 
-Here are some ideas to get you started:
+🎓 First-Year Computer Science Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Currently Learning C and C++
+
+🚀 Aspiring Software Engineer
+
+## My Learning Journey
+- C Programming
+- C++ Programming
+- Problem Solving
+- Data Structures & Algorithms (Upcoming)
+
+## My Goals
+- Build strong programming fundamentals
+- Master Data Structures & Algorithms
+- Build real-world projects
+- Become a Software Development Engineer
+
+## Languages
+- C
+- C++
+
+Thanks for visiting my profile! 😊
