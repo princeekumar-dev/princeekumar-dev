@@ -1,4 +1,4 @@
-
+![Prince Kumar GitHub Banner](./github-banner.png)
 # Hi, I'm Prince Kumar 👋
 
 🎓 First-Year Computer Science Engineering Student
